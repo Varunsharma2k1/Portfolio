@@ -1,13 +1,19 @@
 /** Served from /public by Vercel. Replace the PDF in place to update it. */
 export const RESUME_URL = "/Varun_Sharma_Resume.pdf";
 
-export const SUBSCRIBE_URL =
-  "https://vfpbadp477.execute-api.ap-south-1.amazonaws.com/dev/subscribe";
+export const CONTACT_EMAIL = "varunsharma2k1@gmail.com";
+
+/**
+ * Free Web3Forms access key (https://web3forms.com): contact-form messages are emailed to you.
+ * It is safe to expose in the browser. Set VITE_WEB3FORMS_KEY in .env.local and in Vercel's
+ * Environment Variables. If it is empty, the form opens the visitor's mail app instead.
+ */
+export const WEB3FORMS_KEY: string = import.meta.env.VITE_WEB3FORMS_KEY ?? "";
 
 export const LINKS = {
   github: "https://github.com/Varunsharma2k1",
   linkedin: "https://www.linkedin.com/in/varun-sharma-76a3bb184",
-  email: "mailto:varunsharma2k1@gmail.com",
+  email: `mailto:${CONTACT_EMAIL}`,
 };
 
 export const METRICS = [
@@ -107,8 +113,8 @@ export const PROJECTS: Project[] = [
     route: "/web/portfolio",
     title: "This Portfolio",
     summary:
-      "React + three.js, deployed on Vercel. The 3D scene is a live AWS-style topology that reshapes as you scroll, and the subscribe form posts to a serverless API Gateway → Lambda → DynamoDB backend defined in Terraform.",
-    tech: ["React", "three.js", "Vercel", "Lambda", "DynamoDB", "Terraform"],
+      "React + three.js, deployed on Vercel. The 3D scene is a live AWS-style topology with bloom, light-trail request packets and a camera that changes pose per section, then rearranges into a tiered architecture diagram.",
+    tech: ["React", "TypeScript", "three.js", "React Three Fiber", "Vercel"],
     link: "https://portfolio-seven-smoky-73.vercel.app/",
     repo: "https://github.com/Varunsharma2k1/Portfolio",
   },
@@ -136,7 +142,7 @@ export const STACK: { layer: string; items: string[] }[] = [
   { layer: "Languages", items: ["JavaScript", "Java", "Node.js", "Express", "React.js", "HTML5 / CSS3"] },
   { layer: "API", items: ["REST APIs", "Microservices", "Apache Kafka", "WebSockets / Socket.IO", "JWT & OAuth"] },
   { layer: "Cloud", items: ["EC2", "ECS", "Lambda", "S3", "API Gateway", "DynamoDB", "CloudWatch", "Cloudflare R2"] },
-  { layer: "DevOps", items: ["Docker", "Kubernetes", "GitHub Actions", "Jenkins", "CI/CD", "Terraform"] },
+  { layer: "DevOps", items: ["Docker", "Kubernetes", "GitHub Actions", "Jenkins", "CI/CD"] },
   { layer: "Search & Data", items: ["OpenSearch", "Elasticsearch", "Vector search", "SQL", "MongoDB", "Redis"] },
   { layer: "Practice", items: ["Git", "Postman", "OOP", "Design patterns", "DSA", "Agile / SDLC", "Functional & regression testing"] },
 ];

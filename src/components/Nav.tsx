@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { RESUME_URL } from "../data";
 import { getLenis } from "../smooth";
+import ScrollPipeline from "./ScrollPipeline";
 
 const SECTIONS = ["about", "experience", "projects", "stack", "contact"];
 
@@ -36,9 +37,12 @@ export default function Nav() {
 
   return (
     <header className={`nav ${scrolled ? "nav--solid" : ""} ${open ? "nav--open" : ""}`}>
-      <a href="#top" className="nav__brand mono" onClick={() => setOpen(false)}>
-        <span className="dot dot--green" /> ~/varun
-      </a>
+      <div className="nav__left">
+        <a href="#top" className="nav__brand mono" onClick={() => setOpen(false)}>
+          <span className="dot dot--green" /> ~/varun
+        </a>
+        <ScrollPipeline />
+      </div>
 
       <nav className="nav__links" aria-label="Sections">
         {SECTIONS.map((id, i) => (

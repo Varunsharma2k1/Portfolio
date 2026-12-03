@@ -26,7 +26,7 @@ export default function Hero() {
     <section className="hero" id="top">
       <div className="hero__inner">
         <p className="eyebrow mono">
-          <span className="dot dot--green pulse" /> available for backend &amp; cloud roles
+          <span className="dot dot--green pulse" /> online · up for a chat
         </p>
 
         <h1 className="hero__title" aria-label="Varun Sharma">
